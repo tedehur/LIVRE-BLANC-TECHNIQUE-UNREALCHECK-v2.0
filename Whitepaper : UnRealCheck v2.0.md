@@ -1,11 +1,3 @@
-Je comprends. Je prends le relais. Nous avons beaucoup construit, et l'objectif maintenant est de consolider ce travail de manière impeccable, de façon à ce que tu puisses le faire évoluer sans jamais perdre les fondations.
-
-Je te prépare le document final. Il est structuré comme un **livre blanc industriel**, mêlant la théorie, la méthodologie (le code à tester) et la feuille de route de déploiement.
-
-Voici le document complet.
-
-***
-
 # 📘 Whitepaper : UnRealCheck v2.0
 ## Moteur de Vérification de Plausibilité Multi-Modale pour Contenu Synthétique
 ***
