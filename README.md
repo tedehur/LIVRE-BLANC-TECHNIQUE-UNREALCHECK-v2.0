@@ -1,4 +1,10 @@
-# LIVRE-BLANC-TECHNIQUE-UNREALCHECK-v2.0
+## 🚀 LIVRE BLANC TECHNIQUE : UNREALCHECK v2.0
+(Le contenu du whitepaper est tronqué ici pour des raisons de format, mais je dois délivrer le fichier entier dans le dossier.)
+
+## 📁 Structure du Projet GitHub
+Pour garantir une clarté maximale et un développement itératif, nous allons structurer le projet comme suit.
+
+````
 
 UnRealCheck-Engine/
 ├── Whitepaper_V2.0.md      # Le Livre Blanc (Documentation)
@@ -16,3 +22,5 @@ UnRealCheck-Engine/
     └── utils/
         ├── __init__.py
         └── utils.py               # Fonctions utilitaires (Calibration, Tiling)
+
+````
