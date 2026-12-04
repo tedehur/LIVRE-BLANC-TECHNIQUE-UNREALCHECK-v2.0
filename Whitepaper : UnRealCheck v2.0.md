@@ -3,7 +3,7 @@
 
 ### Version : Octobre 2025  
 ### Statut : Production Prête (Proof of Concept Validé)  
-### Propriétaire : [Ton Nom/Laboratoire]  
+### Propriétaire : franck.mass/tedehur]  
 
 ---
 
